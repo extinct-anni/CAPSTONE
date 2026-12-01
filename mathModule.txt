@@ -1,4 +1,1 @@
-print("my first lkine")
-print("my seond line Sohan")
-print("Marc myslef")
-print("sohan 4 line")
+print("my first djdndkenlkine"
