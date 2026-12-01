@@ -1,5 +1,6 @@
-print("new chnages by Marc")
+print("new chnages by Marc"
 print("my first lkine")
 print("my seond line Sohan")
 print("Marc myslef")
-print("sohan 4 line")
+print("sohan 4 line"
+("Marc ")
