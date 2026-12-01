@@ -1,4 +1,2 @@
 print("new chnages by Marc")
-print("my first lkine")
-print("my second line Marc")
-print("Marc myslef")
+("Marc myslef")
